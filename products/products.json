@@ -656,7 +656,7 @@
       "slug": "eagle-es-200",
       "name": "Eagle ES-200",
       "category": "LARGE COMMERCIAL",
-      "image": "/products/images/eagle-es-200.webp",
+      "image": "/products/images/images.jpg",
       "description": "Eagle ES-200 is a large-capacity security safe designed for substantial protected storage in business and commercial environments.",
       "details": [
         "Designed for larger commercial storage requirements.",
@@ -672,7 +672,8 @@
         "lock": "Electronic + key lock",
         "fire": "1 hour",
         "storage": "1 drawer + 2 shelves"
-      }
+      },
+      "image2": "/products/images/eagle-es-200-1.webp"
     },
     {
       "slug": "eagle-ss-200",
