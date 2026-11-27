@@ -700,7 +700,7 @@
       "slug": "eagle-es-350",
       "name": "Eagle ES-350",
       "category": "LARGE COMMERCIAL",
-      "image": "/products/images/eagle-es-350.webp",
+      "image": "/products/images/shopping.webp",
       "description": "Eagle ES-350 is a large-capacity security safe designed for substantial protected storage in business and commercial environments.",
       "details": [
         "Designed for larger commercial storage requirements.",
@@ -716,13 +716,14 @@
         "lock": "Electronic + key lock",
         "fire": "1 hour",
         "storage": "1 drawer + 3 shelves"
-      }
+      },
+      "image2": "/products/images/eagle-es-350-features-overview.webp"
     },
     {
       "slug": "eagle-ss-350",
       "name": "Eagle SS-350",
       "category": "LARGE COMMERCIAL",
-      "image": "/products/images/eagle-ss-350.webp",
+      "image": "/products/images/eagle-fire-resistant-safe-ss-350-2-key-lock-grey.jpg.webp",
       "description": "Eagle SS-350 is a large-capacity security safe designed for substantial protected storage in business and commercial environments.",
       "details": [
         "Designed for larger commercial storage requirements.",
@@ -738,7 +739,8 @@
         "lock": "Non-changeable combination + key lock",
         "fire": "1 hour",
         "storage": "1 drawer + 3 shelves"
-      }
+      },
+      "image2": "/products/images/shopping.webp"
     },
     {
       "slug": "godrej-fr-720el",
