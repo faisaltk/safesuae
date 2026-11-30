@@ -981,7 +981,7 @@
       "slug": "eagle-ege-100",
       "name": "Eagle EGE-100",
       "category": "LUXURY INTERIOR",
-      "image": "/products/images/eagle-ege-100.webp",
+      "image": "/products/images/14344_eagleege-100fireresistantsafe_digital_key_fingerprintlock_black_2000x.webp",
       "description": "Eagle EGE-100 is a premium interior safe designed to combine discreet secure storage with a refined installation for residential or executive environments.",
       "details": [
         "Designed for discreet storage of valuables.",
@@ -989,7 +989,8 @@
         "Focus on secure access and practical organization.",
         "Model: Eagle EGE-100."
       ],
-      "specifications": {}
+      "specifications": {},
+      "image2": "/products/images/images.jpg"
     },
     {
       "slug": "eagle-ege-120",
