@@ -198,7 +198,7 @@
       "slug": "valberg-frs-32kl",
       "name": "Valberg FRS-32KL",
       "category": "SMALL / HOME & OFFICE",
-      "image": "/products/images/valberg-frs-32kl.webp",
+      "image": "/products/images/0000-001vlbrg_1.jpg",
       "description": "Valberg FRS-32KL is a compact security safe designed for convenient protection of valuables, documents and personal items in homes and offices.",
       "details": [
         "Compact secure-storage solution.",
@@ -214,7 +214,8 @@
         "lock": "2 key locks",
         "fire": "60 min",
         "storage": "1 tray"
-      }
+      },
+      "image2": "/products/images/valberg-frs-32-kl-fir-resistant-safe-2.jpg"
     },
     {
       "slug": "valberg-frs-32el",
