@@ -375,7 +375,7 @@
       "slug": "godrej-fr-560el",
       "name": "Godrej FR-560EL",
       "category": "MEDIUM",
-      "image": "/products/images/godrej-fr-560el.webp",
+      "image": "/products/images/r.jpg",
       "description": "Godrej FR-560EL is a medium-capacity security safe designed for organized protection of important documents, valuables and business assets.",
       "details": [
         "Designed for medium-capacity secure storage.",
@@ -391,13 +391,14 @@
         "lock": "Digital + key lock",
         "fire": "120 min",
         "storage": "1 drawer + 1 shelf"
-      }
+      },
+      "image2": "/products/images/24b-1.jpg"
     },
     {
       "slug": "godrej-fr-560kl",
       "name": "Godrej FR-560KL",
       "category": "MEDIUM",
-      "image": "/products/images/godrej-fr-560kl.webp",
+      "image": "/products/images/150300600129_n6opmhjn12s6iqze.jpg",
       "description": "Godrej FR-560KL is a medium-capacity security safe designed for organized protection of important documents, valuables and business assets.",
       "details": [
         "Designed for medium-capacity secure storage.",
@@ -413,7 +414,8 @@
         "lock": "2 key locks",
         "fire": "120 min",
         "storage": "1 drawer + 1 shelf"
-      }
+      },
+      "image2": "/products/images/24b-1.jpg"
     },
     {
       "slug": "valberg-frs-67el",
