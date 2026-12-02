@@ -1128,7 +1128,7 @@
       "slug": "eiko-osd-e",
       "name": "EIKO OSD-E",
       "category": "EIKO",
-      "image": "/products/images/eiko-osd-e.webp",
+      "image": "/products/images/eosd-e.jpg",
       "description": "EIKO OSD-E is a EIKO security safe designed for controlled storage of valuables and important documents in home, office or commercial environments.",
       "details": [
         "Designed for secure storage.",
@@ -1144,7 +1144,8 @@
         "lock": "Digital + cylinder key lock",
         "fire": "1 hour",
         "storage": "1 shelf + 1 drawer"
-      }
+      },
+      "image2": "/products/images/eosdo.jpg"
     },
     {
       "slug": "eiko-701-ekg",
