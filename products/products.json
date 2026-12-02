@@ -1105,7 +1105,7 @@
       "slug": "eiko-oss-e",
       "name": "EIKO OSS-E",
       "category": "EIKO",
-      "image": "/products/images/eiko-oss-e.webp",
+      "image": "/products/images/e_oss_jer2.png",
       "description": "EIKO OSS-E is a secure storage safe with a digital personal code and built-in cylinder key lock, designed for organized storage of documents and valuables.",
       "details": [
         "1–10 digit personal code digital lock.",
@@ -1121,7 +1121,8 @@
         "lock": "Digital + cylinder key lock",
         "fire": "1 hour",
         "storage": "1 tray"
-      }
+      },
+      "image2": "/products/images/e-osso.jpg"
     },
     {
       "slug": "eiko-osd-e",
