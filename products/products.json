@@ -749,7 +749,7 @@
       "slug": "godrej-fr-720el",
       "name": "Godrej FR-720EL",
       "category": "LARGE COMMERCIAL",
-      "image": "/products/images/godrej-fr-720el.webp",
+      "image": "/products/images/r.jpg",
       "description": "Godrej FR-720EL is a large-capacity security safe designed for substantial protected storage in business and commercial environments.",
       "details": [
         "Designed for larger commercial storage requirements.",
@@ -765,7 +765,8 @@
         "lock": "Digital + key lock",
         "fire": "120 min",
         "storage": "1 drawer + 1 shelf"
-      }
+      },
+      "image2": "/products/images/r-1-.jpg"
     },
     {
       "slug": "godrej-dataline-90l",
